@@ -1,6 +1,6 @@
 # Hi, I'm Devanandana Ningileri 👋
 
-### Operations & Data Analyst · Dubai, UAE
+### Financial Operations & Data Analyst · Dubai, UAE
 
 I turn messy operational data into clear dashboards, decisions and smoother processes. I've spent over two years in operations, coordinating suppliers, purchase orders, compliance documentation and cross-team workflows. I hold an **MSc in Finance and Investment** and a **BA in Economics and Political Science**.
 
@@ -33,7 +33,7 @@ I turn messy operational data into clear dashboards, decisions and smoother proc
 
 ## 💼 Experience snapshot
 
-- **Operations Coordinator (Team Lead)**, ECO247 Ltd, UK · 2025–2026
+- **Finance Operations Analyst (Team Lead)**, ECO247 Ltd, UK · 2025–2026
   - Ran supplier and logistics partner coordination, purchase orders, compliance documentation and Excel/Power BI KPI reporting.
   - Managed the company's LinkedIn and Instagram.
 - **Junior Operations Analyst (Intern)**, Dr Prem's Diabetic Centre, India · 2023–2024
