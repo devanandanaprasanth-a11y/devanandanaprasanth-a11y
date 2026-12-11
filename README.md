@@ -1,8 +1,8 @@
 # Hi, I'm Devanandana Ningileri 👋
 
-### Financial Operations & Data Analyst · Dubai, UAE
+### Operations Analyst (Business & Finance)· Dubai, UAE
 
-I turn messy operational data into clear dashboards, decisions and smoother processes. I've spent over two years in operations, coordinating suppliers, purchase orders, compliance documentation and cross-team workflows. I hold an **MSc in Finance and Investment** and a **BA in Economics and Political Science**.
+I turn messy operational data into clear dashboards, decisions and smoother processes. I've spent over two years in financial,operations, coordinating suppliers, purchase orders, compliance documentation and cross-team workflows. I hold an **MSc in Finance and Investment** and a **BA in Economics and Political Science**.
 
 📍 Based in Dubai · 🟢 Open to operations, customer experience (CX), data and people operations roles in the UAE
 
